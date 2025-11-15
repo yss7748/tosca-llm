@@ -1,0 +1,151 @@
+Category,Item/Feature,Syntax/Command/Value,Description/Notes,Source Page
+Introduction,Tosca Test Suite,N/A,N/A,1
+Introduction,Overview of Tosca,N/A,N/A,1
+Scanning,Demo Web Shop Registration Process,N/A,N/A,1
+Scanning,Overview of XScan,N/A,N/A,1
+Browser Control,Close,Open,Maximize Browsers and Bring them to front,N/A
+Browser Control,Opening Private Browser Windows,N/A,N/A,1
+Browser Control,Clear IE browser history,N/A,N/A,1
+Buffer Operation,Standard Buffer,{B[<BUFFERVALUE>]},Standard buffer operation,1
+Buffer Operation,Dynamic Buffer,{XB[<DYNAMICBUFFERVALUE>]},Dynamic buffer operation,1
+Browser Testing,Cross Browser Testing,N/A,N/A,1
+Browser Testing,Tbox Set Buffer,N/A,Used in cross browser testing,1
+Browser Testing,Open URL for IE,Chrome,Edge,N/A
+Configuration,Setting the Configuration Parameter,N/A,N/A,1
+Configuration,Taking Screenshots,N/A,N/A,1
+Math/Calc Function,MATH Functions,{MATH[{<VAL1><OPERATOR><VAL2>...<OPERATOR><VALN>]},Use if Microsoft® Excel is not installed to perform calculations,1
+Math/Calc Function,CALC Functions,{CALC[{<VAL1><OPERATOR><VAL2>...<OPERATOR><VALN>]},General calculation function,1
+Date/Random,Dynamic Date Expressions,{<EXPRESSION>[<Basedate>][<Offset>][<Format>]},N/A,1
+Date/Random,Random Values,{RND[<NUMBER>]},Length of the digits,1
+Advanced,Real Time Folder Structure Creation,N/A,N/A,1
+Input,Send keys Concept,"{SENDKEYS[""<Microsoft SendKeys command>""]}",Used to send keyboard commands,1
+Input,Handling Dropdowns or Comboboxes,N/A,N/A,1
+Input,Table Steering,N/A,N/A,1
+Input,Pixel Method or Percentile Method or Mouse Click Method,{Click[OffsetHorizontal] [Offset Vertical]},N/A,1
+Input,TEXTINPUT method,{TEXTINPUT[ENTER THE KEYWORD VALUES]},Used for text input,1
+Flow Control,Recovery Scenarios,N/A,N/A,1
+Flow Control,Loops and Conditions,N/A,N/A,1
+Configuration,Steering Parameters,UserSimulation,Steering Parameter,1
+Configuration,Steering Parameters,WaitAfter,Steering Parameter,1
+Configuration,Steering Parameters,SendKeysDelay,Steering Parameter,1
+Configuration,Steering Parameters,WaitBefore,Steering Parameter,1
+Configuration,Steering Parameters,ScrollingBehaviour,Steering Parameter,1
+Configuration,Steering Parameters,FireEvent (Obstacle #78264),Steering Parameter,1
+Configuration,Configuration Parameters,ExplicitName,Configuration Parameter,1
+Configuration,Configuration Parameters,ConstraintIndex,Configuration Parameter,1
+Shell Operations,TC Shell Operations,N/A,N/A,1
+Reusable Assets,Reusable TestStepBlocks,N/A,N/A,1
+Reusable Assets,Test Mandates,N/A,N/A,1
+Advanced,Regular Expressions,"{REGEX[""regular expression""]}",Used to compare if target attribute matches the regex string,1
+Advanced,Excel Handling,N/A,N/A,1
+Advanced,TC String Operations,Global.Search,N/A,1
+Advanced,TC String Operations,Global.Replace,N/A,1
+Advanced,DB Automation,N/A,N/A,1
+Advanced,Test Case Design,N/A,N/A,1
+Browser Config,Test Configuration Parameter (TCP),Browser Chrome or InternetExplorer or Firefox or Edge,Tells Tosca which Browser to check for,2
+Standard Module,Start Program,Tbox Start Program,N/A,2
+Standard Module,Open URL,Open URL,N/A,2
+Standard Module,Window Operation,Tbox Window Operation,N/A,2
+IE Command,Delete Temporary Internet Files,RunDII32.exe InetCpl.cpl,ClearMyTracksByProcess 8,Clears temporary internet files
+IE Command,Delete Cookies,RunDll32.exe InetCpl.cpl,ClearMyTracksByProcess 2,Clears cookies
+IE Command,Delete History,RunDII32.exe InetCpl.cpl,ClearMyTracksByProcess 1,Clears browsing history
+IE Command,Delete Form Data,RunDll32.exe InetCpl.cpl,ClearMyTracksByProcess 16,Clears form data
+IE Command,Delete Passwords,RunDIl32.exe InetCpl.cpl,ClearMyTracksByProcess 32,Clears saved passwords
+IE Command,Delete All,RunDll32.exe InetCpl.cpl,ClearMyTracksByProcess 255,Clears all standard data types
+IE Command,Delete All + files and settings stored by Add-ons,RunDll32.exe InetCpl.cpl,ClearMyTracksByProcess 4351,Clears all data including add-ons data
+IE Value Parameter,Browsing History,1,Parameter value,3
+IE Value Parameter,Cookies,2,Parameter value,3
+IE Value Parameter,Temporary Internet Files,4,Parameter value,3
+IE Value Parameter,Offline favorites and download history,8,Parameter value,3
+IE Value Parameter,Form Data,16,Parameter value,3
+IE Value Parameter,Passwords,32,Parameter value,3
+IE Value Parameter,Phishing Filter Data,64,Parameter value,3
+Chrome Command,Clear History,"DEL ""%LOCALAPPDATA%\Google\Chrome\User Data\Default\History""",Clears Chrome history,3
+Chrome Command,Clear Cookies,"DEL ""%LOCALAPPDATA%\Google\Chrome\User Data\Default\Cookies""",Clears Chrome cookies,3
+Chrome Command,Clear Cache,"DEL ""%LOCALAPPDATA%\Google\Chrome\User Data\Default\Cache""",Clears Chrome cache,3
+MATH Function,Arithmetic,{MATH[2*(10+5)]},Example,4
+MATH Function,Increment,{MATH[{B[strValue3]}+2]},Example,4
+MATH Function,Maximum Number,{MATH[Max({B[strValue1]},{B[strValue3]})]},Example
+MATH Function,Power,{MATH[Pow(3,2)]},Example
+MATH Function,Square Root,{MATH[Sqrt(144)]},Example,4
+MATH Operator,basic arithmetic operations,+,-,*
+MATH Operator,Modulo operation,%,N/A,5
+MATH Operator,equals,==,N/A,5
+MATH Operator,does not equal,!=,N/A,5
+MATH Operator,AND operation for two items,&&,N/A,5
+MATH Operator,OR operation for two items,||,N/A,5
+MATH Operator,less than,<,N/A,5
+MATH Operator,greater than,>,N/A,5
+MATH Function,Abs,$Abs(-1)$,Returns the absolute value of a specified number,5
+MATH Function,Ceiling,$Ceiling(1.5)$,Returns the smallest integer greater than or equal to the specified number,5
+MATH Function,Floor,$Floor(1.5)$,Returns the largest integer less than or equal to the specified number,5
+MATH Function,Max,$Max(1,2)$,Returns the larger of two specified numbers
+MATH Function,Min,$Min(1,2)$,Returns the smaller of two numbers
+MATH Function,Pow,$Pow(3,2)$,Returns a specified number raised to the specified power
+MATH Function,Round,Round (3.222,2),Rounds a value according to the IEEE 754 standard
+MATH Function,Sign,$Sign(-10)$,Returns a value indicating the sign of a number,5
+MATH Function,Sqrt,$Sqrt(4)$,Returns the square root of a specified number,5
+CALC Function,Arithmetic,{CALC[2*(10+5)]},Example,6
+CALC Function,Power,{CALC[3^2]},Example,6
+CALC Function,Decimal,{CALC[0.003456+0.004567]},Example,6
+CALC Function,Length of a String,"{CALC[LEN("""""""" {B[strFullName]} """""""")]}",N/A,6
+CALC Function,Trim Space,"{CALC[TRIM(""""""""{B[strUPPERCASE]}"""""""")]}",N/A,6
+CALC Function,Upper Case to Lower Case,"{CALC[LOWER(""""""""{B[strUPPERCASE]}"""""""")]}",N/A,7
+CALC Function,Lowercase to Uppercase,"{CALC[UPPER(""""""""{B[strLOWERCASE]}"""""""")]}",N/A,7
+Date Expression,Full date,{DATE},30.12.2015,7
+Date Expression,Current time,{TIME},15:09,7
+Date Expression,Current time stamp,(DATETIME),20151230150900,7
+Date Expression,Current day,{DAY},30,7
+Date Expression,Current month,{MONTH},12,7
+Date Expression,Current year (two-digit),{YEAR},15,7
+Date Expression,First day of the current month as a complete date,{MONTHFIRST},01.12.2015,7
+Date Expression,Last day of the current month as a complete date,{MONTHLAST},31.12.2015,7
+Date Prefix,Date,day,month or year,according to the system settings that are currently valid
+Date Prefix,Day,month and year are always entered in double figures. Single digit results are returned with a leading zero digit.,{NDAY},N/A
+Date Unit,days,d,N/A,8
+Date Unit,workdays,W,N/A,8
+Date Unit,months,M,N/A,8
+Date Unit,Years,y,N/A,8
+Random Value,Length of the Digits,{RND[<NUMBER>]},N/A,8
+Random Value,Length In-Between,{RND[<LOWERLIMIT>][<UPPERLIMIT>]},N/A,8
+Random Value,Length of the Characters,{RANDOMTEXT[<Name>]},N/A,8
+Random Value,Random Decimal,{RNDDECIMAL[<Length of random number>][<Decimal places>]},N/A,8
+Send Keys,BACKSPACE,{BACKSPACE},{BS},or {BKSP}
+Send Keys,ENTER,{ENTER} or ~,N/A,9
+Send Keys,SHIFT,+,N/A,10
+Send Keys,CTRL,^,N/A,10
+Send Keys,ALT,%,N/A,10
+Click Operation,Click with the left mouse button,{CLICK},N/A,14
+Click Operation,Double click with the left mouse button,{DOUBLECLICK},N/A,14
+Click Operation,Click with the left mouse button which lasts for two seconds,{LONGCLICK},N/A,14
+Click Operation,Click with the right mouse button,{RIGHTCLICK},N/A,14
+Mouse Movement,Jump,Jump,The mouse pointer jumps directly to the clicked location,14
+Mouse Movement,Smooth,Smooth,The mouse pointer moves smoothly towards the clicked location,14
+Mouse Movement,Horizontal First,Horizontal First,The mouse pointer moves along the horizontal axis first,15
+Mouse Movement,VerticalFirst,VerticalFirst,The mouse pointer moves along the vertical axis first,15
+Dropdown Handling,Select Multiple Items Based On Index,ExplicitName,Value = \#1 \#last;\#n (Configuration Parameter),12
+Dropdown Handling,Result Count (Module),Cardinality = 0-n,Set value in properties of dropdown module,12
+Dropdown Handling,Result Count (Test Case),ResultCount -> strListItemsCount (Buffer),N/A,12
+Dropdown Handling,Child Element Count (Buffer),childElementCount -> initItemsCount,Set action mode to Buffer on parent dropdown box,13
+Dropdown Handling,Count using Length (Buffer),length -> initItemCount,Set action mode to Buffer on parent dropdown box,13
+Table Handling,Scanning,Rows and Columns in Show Content Preview,Use for scanning required Table,14
+Table Handling,Radio Button Business Parameter,DefaultName \| {B[header]},Add to Radio Button at cell level in both Row and Column,14
+TC Shell Command,UpdateAll,UpdateAll,To Update Tosca Repository,16
+TC Shell Command,Checkout Tree,Checkout Tree,To Checkout Respective Testcase or Node,16
+TC Shell Command,Run,Run,To Run Execution Lists,16
+TC Shell Command,CheckinAll,CheckinAll,All objects checked out will be checked into the common repository,16
+TC Shell Command,JumpToNode,JumpToNode,Requires updating Node Path,16
+Powershell Command,Get Folder Count,Get-ChildItem \| Measure-Object \| \% {\$_.Count} \| Clip,N/A,17
+Powershell Command,Get File Count,Get-ChildItem -File \| Measure-Object \| \% {\$_.Count} \| Clip,N/A,17
+Powershell Command,Delete a File,Remove-Item -Path 'C:\Power\New folder\New Text Document.txt',N/A,18
+Reusable TS Block,Parameter Placeholder,{PL[strFirstName]},Drag and drop required parameters to corresponding attribute value column,18
+Regex,Basic Syntax,"{REGEX[""regular expression""]}",Must be specified within double quotation marks,19
+Regex,Random Generation,"{RANDOMREGEX[""<Regular expression>""]}",Generates a random value matching the expression,19
+Regex,Extraction to Buffer,"{Regex[""expression(?<buffer name>subexpression)expression""]}",Extracting text using regular expressions to a buffer,19
+DB Automation,Module,DB Expert module,Used to read and write data to respective DB,21
+DB Automation,ODBC Driver,Microsoft Access Driver .mdb.accdb,Select this driver when setting up DSN,21
+DB Automation,DB Expert Input,DSN,Prudhvi (Example DSN name),21
+DB Automation,DB Expert Input,statement,CREATE TABLE CUSTOMER (...),SQL statement for DB automation
+DB Automation,DB Expert Input,CloseConnection,True,Closes the DB connection
+DB Automation,64-bit ODBC Utility,C:\Windows\System32\odbcad32.exe,Used if engine is installed to Program Files (64-bit),22
+DB Automation,32-bit ODBC Utility,C:\Windows\SysWOW64\odbcad32.exe,Used if engine is installed to Program Files (x86) (32-bit),22

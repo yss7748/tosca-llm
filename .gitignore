@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtualenvs
+venv/
+.venv/
+env/
+*.env
+
+# macOS
+.DS_Store
+
+# Model files (Llama gguf etc.)
+models/
+*.gguf
+
+# Local data artifacts (regenerate or keep local)
+tosca-llm-data/docs.json
+tosca-llm-data/feedback_docs.json
+tosca-llm-data/syntax_docs.json
+tosca-llm-data/tosca_guide.pdf
+
